@@ -4,7 +4,7 @@ When importing a large dataset as a one-off, it's sometimes easier to manipulate
 
 But for regular imports from CSV files playing with the date import can be frustrating.
 
-Normally, dates imported will be in the Unix time stamp format, but if your data is in a DD/MM/YYYY or MM/DD/YYYY format things can get a bit tricky.
+Normally, importing dates are expected to be in the Unix timestamp format, but if your data is in a DD/MM/YYYY or MM/DD/YYYY format things can get a bit tricky.
 
 I knew I had to convert the date format with this module (Feeds Tamper) but after about four hours of experimenting trying to import a supplier invoice with a date format of DD/MM/YYYY I had no luck, so, I decided to look at the code.
 
