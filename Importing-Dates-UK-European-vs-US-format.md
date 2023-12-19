@@ -25,7 +25,7 @@ whereas if the separator is a dash (-) or a dot (.), then the European d-m-y for
 
 So, we need to do a two-pronged attack on the date field we want to import, and it's pretty simple :)
 
-We need to add to plugins on the Tamper tab for the date.
+We need to add two plugins on the Tamper tab for the date field.
 
 ![image](https://github.com/backdrop-contrib/feeds_tamper/assets/1705388/211d0b82-2f5e-424f-9b1a-b534cbf3446c)
 
